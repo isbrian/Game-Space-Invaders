@@ -9,6 +9,6 @@
     "test": "node --test test/regression.test.js test/server.test.js"
   },
   "dependencies": {
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   }
 }
